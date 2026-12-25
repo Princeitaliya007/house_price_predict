@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Flat Price Estimator", page_icon="🏠", layout="centered")
 
-MODEL_PATH = Path(__file__).with_name("dt_regressor_pipeline.pkl")
+MODEL_PATH = Path(__file__).with_name("https://github.com/Princeitaliya007/house_price_predict/blob/main/dt_regressor_pipeline.pkl")
 
 
 @st.cache_resource
